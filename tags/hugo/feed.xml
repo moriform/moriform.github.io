@@ -5,7 +5,7 @@
     <link>https://moriform.com/tags/hugo/</link>
     <description>森林深处少有人经过的站点。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 27 Nov 2026 13:16:10 &#43;0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 02:24:23 &#43;0000</lastBuildDate>
     <atom:link href="https://moriform.com/tags/hugo/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>大概是最后一次博客大调整</title>
@@ -16,7 +16,7 @@
 &lt;p&gt;这次博客采用了和以前完全不一样的结构，使用了Hugo为博客的主要框架。&lt;/p&gt;
 &lt;h2 id=&#34;使用hugo的原因有以下几点&#34;&gt;使用Hugo的原因有以下几点：&lt;/h2&gt;
 &lt;p&gt;其一，服务器一年99元的活动快结束了，一年1000元的aliyun服务器作为博客托管服务肯定性价比是不高的，原先的计划就是等服务器到期之后把github page的内容直接解析到域名中去。既然迟早要换成静态博客，不如现在就准备更换。&lt;/p&gt;
-&lt;p&gt;其二，Wordpres经历让我发现一个拥有后台的博客并不是我的刚需，尤其是一个每天后台被攻打几千次动不动就报数据库问题存储问题还有PHP问题的wordpress。静态博客的最大好处就是在本地保留一个文档库，本地编写文档上传渲染的静态页面，一次配置之后就可以安心写博客不用在意其他的服务器问题。&lt;/p&gt;
+&lt;p&gt;其二，Wordpress经历让我发现一个拥有后台的博客并不是我的刚需，尤其是一个每天后台被攻打几千次动不动就报数据库问题存储问题还有PHP问题的wordpress。静态博客的最大好处就是在本地保留一个文档库，本地编写文档上传渲染的静态页面，一次配置之后就可以安心写博客不用在意其他的服务器问题。&lt;/p&gt;
 &lt;h2 id=&#34;于是我开始了hugo的搭建&#34;&gt;于是我开始了hugo的搭建。&lt;/h2&gt;
 &lt;p&gt;为了hugo博客的稳定性，我没有dart sass组件，这样就不能使用大多数高人气的hugo主题，所以我用deepseek写了一个主题，一个属于我自己的基于贴片的主题。没有过多的动画和颜色，就只是一个保留我文章的地方。且通过deepseek丰富的前端知识，我还了解到相当多的以前没有实践的点子，比如将笔记藏起来不让搜索引擎和网友发现的方法，以及将周记100年后才推出的方法。&lt;/p&gt;
 &lt;p&gt;博客依旧拥有一些基本功能，评论功能我使用了atlas部署mangodb和netlify部署twikoo，邮箱功能我沿用了以前aliyun设置的smtp服务基本保持不变，这两项的部署对于我这种小体量博客来说也是免费的。之前我使用的评论系统是giscus，但是考虑到我的读者不可能都有github账号，就还是用了这个匿名也可以发评论的系统。&lt;/p&gt;
