@@ -5,8 +5,66 @@
     <link>https://moriform.com/</link>
     <description>森林深处少有人经过的站点。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 07 Dec 2026 15:43:00 &#43;0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 15:07:02 &#43;0000</lastBuildDate>
     <atom:link href="https://moriform.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>我用AI协助减少算法推送</title>
+      <link>https://moriform.com/2026/12/12/ybhbsrfa/</link>
+      <pubDate>Sat, 12 Dec 2026 20:38:16 &#43;0800</pubDate>
+      <guid>https://moriform.com/2026/12/12/ybhbsrfa/</guid>
+      <description>&lt;h2 id=&#34;前言&#34;&gt;前言&lt;/h2&gt;
+&lt;p&gt;在互联网一天产生的数据远高于正常人所能处理信息量的今天，人民日益增长的信息质量需求和平台想要推送来钱快的热流之间的矛盾显得格外突出，所以在沙土淘金且不会被陷入沙坑里成了重要的生存技能。在诸多生存技能中，最传统但是最有用的是古早互联网时代传下的“搜索”和“订阅”。它们可以保证我们接受数据的主动性和可选择性。&lt;/p&gt;
+&lt;p&gt;然而现在的平台不愿意把信息获取的主动权交给互联网使用者，这不利于将广告送给用户换钱。所以“订阅”成了“推送”，“搜索”也有了掺毒，种种行为削弱了数据的创造者，打着“猜你喜欢”的名义把情绪和广告输送给了用户。&lt;/p&gt;
+&lt;p&gt;在这样的背景下，要想在互联网高质量地生活，就得重新回归最纯粹的搜索和订阅，而尽可能少地遇见算法和推送。&lt;/p&gt;
+&lt;p&gt;我一直使用RSS来实现订阅，这种阅完即焚的方式能让我高效地获取信息。但是对于无法获取RSS的网站以及一些搜索作业，我不得不重新回到平台去找需要的信息。&lt;/p&gt;
+&lt;p&gt;幸运的是我的苹果手机卡的要死且只有128G，我的全部娱乐（视频游戏帖子）和工作都在电脑上完成，而电脑一直存在着远古时期的传说级武器——浏览器用于呈现信息和改变信息呈现的方式。所以浏览器的合理使用成为了我减少平台流量推送的方法。&lt;/p&gt;
+&lt;h2 id=&#34;一句话说明原理&#34;&gt;一句话说明原理&lt;/h2&gt;
+&lt;p&gt;我用DeepSeek写了Tampermonkey脚本来对于对象页面进行修改。&lt;/p&gt;
+&lt;h2 id=&#34;细节说明&#34;&gt;细节说明&lt;/h2&gt;
+&lt;p&gt;Tampermonkey可以使用js脚本做到对于页面进行大多可以想象的改造，如页面布局修改，增删元素。而AI在分析前端的速度远高于一个不懂前端的人。所以我们可以直接让AI编写JS脚本，对于页面中的大部分无用的元素进行删除。&lt;/p&gt;
+&lt;h3 id=&#34;小红书&#34;&gt;小红书&lt;/h3&gt;
+&lt;p&gt;我的小红书无用的元素包括：首页的推送；直播短视频的入口和搜索栏的“猜你想搜”。
+&lt;img
+  src=&#34;https://moriform.com/2026/12/12/ybhbsrfa/image.webp&#34;
+  srcset=&#34;https://moriform.com/2026/12/12/ybhbsrfa/image_hu_14b694dfc3ae363d.webp 800w, https://moriform.com/2026/12/12/ybhbsrfa/image.webp 1248w&#34;
+  sizes=&#34;(max-width: 700px) 100vw, 780px&#34;
+  width=&#34;1248&#34; height=&#34;1352&#34;
+  alt=&#34;&#34;
+  loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/p&gt;
+&lt;p&gt;最后通过脚本呈现的效果是首页只剩下搜索栏（且没有“猜你想搜”）。左侧也没有任何视频直播的入口。&lt;/p&gt;
+&lt;p&gt;&lt;img
+  src=&#34;https://moriform.com/2026/12/12/ybhbsrfa/image-1.webp&#34;
+  srcset=&#34;https://moriform.com/2026/12/12/ybhbsrfa/image-1_hu_aa0b9edf686a6778.webp 800w, https://moriform.com/2026/12/12/ybhbsrfa/image-1.webp 1231w&#34;
+  sizes=&#34;(max-width: 700px) 100vw, 780px&#34;
+  width=&#34;1231&#34; height=&#34;1150&#34;
+  alt=&#34;&#34;
+  loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/p&gt;
+&lt;h3 id=&#34;抖音&#34;&gt;抖音&lt;/h3&gt;
+&lt;p&gt;虽然我很少使用抖音，但一打开抖音网页就是自动播放的大响度视频让偶尔不得不上去找速成教程的我心烦。抖音显示如图：&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://moriform.com/2026/12/12/ybhbsrfa/image-2.webp&#34; alt=&#34;&#34; width=&#34;929&#34; height=&#34;1151&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/p&gt;
+&lt;p&gt;其中引人的要素主要有这几种：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;搜索栏的“猜你喜欢”，“热搜”&lt;/li&gt;
+&lt;li&gt;自动播放的视频&lt;/li&gt;
+&lt;li&gt;抖音精选页面&lt;/li&gt;
+&lt;li&gt;“精选”，“推荐”，“ai抖音”入口&lt;/li&gt;
+&lt;li&gt;“直播”，“放映厅”，“短剧”，“小游戏”入口
+针对这些元素可直接让AI写脚本：删去入口，删去搜索栏的无用信息，修改视频的播放逻辑让视频点击之后才能播放，并修改url跳转，在打开抖音精选页面的时候直接跳转到关注页面。之后再打开页面就干净了许多。
+&lt;img src=&#34;https://moriform.com/2026/12/12/ybhbsrfa/image-3.webp&#34; alt=&#34;&#34; width=&#34;933&#34; height=&#34;629&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;bilibili搜索引擎&#34;&gt;BILIBILI搜索引擎&lt;/h3&gt;
+&lt;p&gt;Bilibili在油猴里面有一个&lt;a href=&#34;https://github.com/the1812/Bilibili-Evolved&#34;&gt;Bilibili-Evolved&lt;/a&gt;可以解决大部分优化问题。我用自定义顶部和仅搜索主页屏蔽推送，同时使用RSS订阅B站UP主。&lt;/p&gt;
+&lt;p&gt;其最大的问题是搜索引擎里面掺毒，一个关键词可以搜出毫无关联的视频，只因为这个视频热度高或者以前看过或者你可能喜欢，一个长视频网站靠这种方式提高用户使用时间简直就是耻辱。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://moriform.com/2026/12/12/ybhbsrfa/image-4.webp&#34; alt=&#34;&#34; width=&#34;927&#34; height=&#34;1371&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/p&gt;
+&lt;p&gt;不过解决的办法是有的。就是使用过滤器，B站唯一仅存的良心就是在用户认真搜索的时候没有推送，而最理想的自然搜索方法是调整“开始日期”和“结束日期”从B站建站开始到今天结束，其他都不变，这样处理的搜索就没有额外的掺毒。&lt;/p&gt;
+&lt;p&gt;但是，如果每一次搜索都要设置一次时间从建站开始到今天最后一秒，搜索的程序就会过于繁琐。所以我们可以让AI写一个js脚本，在每一次搜索的时候url后面加上属于时间范围设置的后缀，这样就可以每一次搜索自动加上过滤器避免算法掺毒。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://moriform.com/2026/12/12/ybhbsrfa/image-5.webp&#34; alt=&#34;&#34; width=&#34;931&#34; height=&#34;1288&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/p&gt;
+&lt;p&gt;同时AI说明了目前依旧可以使用分区和二级分区进行搜索过滤的可能性，经过几番调试之后也成功了，看着在舞蹈区搜索“初音”第一页就搜出这么个久违的玩意儿也是感动到哭了。&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://moriform.com/2026/12/12/ybhbsrfa/QQ20261212-202523.gif&#34; alt=&#34;&#34; width=&#34;384&#34; height=&#34;314&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/p&gt;
+&lt;h2 id=&#34;后话&#34;&gt;后话&lt;/h2&gt;
+&lt;p&gt;本文不具备任何的技术教程，也不是一篇技术文章。因为我毫无js的知识，我所做的只是告诉DeepSeek详细需求:请给我写一个油猴的js脚本，作用于网页&amp;hellip;，作用是&amp;hellip;然后慢慢调试到自己满意的程度，在AI将技术门槛降低的时候任何人都可以这样去做。如无必要，勿增实体，很多人尝试使用新的软件，新的概念去“戒毒”，最后因为不习惯或难度过大难以坚持而放弃。所以本文推荐这一套方法减小推送的影响，仅改造自己最常用的工具，一次心血来潮之后效果是长久的。至于具体如何去改造常用的平台，使用者的心里是最清楚的。&lt;/p&gt;
+</description>
+    </item>
     <item>
       <title>大概是最后一次博客大调整</title>
       <link>https://moriform.com/2026/11/26/lasthugobuildmaybe/</link>
@@ -874,66 +932,6 @@ HOTLINK_INCLUDE_PATHS: /weibo
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;ln&#34;&gt;80&lt;/span&gt;&lt;span class=&#34;cl&#34;&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;ln&#34;&gt;81&lt;/span&gt;&lt;span class=&#34;cl&#34;&gt;    &lt;span class=&#34;n&#34;&gt;i&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;=&lt;/span&gt; &lt;span class=&#34;n&#34;&gt;i&lt;/span&gt; &lt;span class=&#34;o&#34;&gt;+&lt;/span&gt; &lt;span class=&#34;mi&#34;&gt;1&lt;/span&gt;
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>Cubase水平滚动反向的解决方法</title>
-      <link>https://moriform.com/2023/09/05/cubase%E6%B0%B4%E5%B9%B3%E6%BB%9A%E5%8A%A8%E5%8F%8D%E5%90%91%E7%9A%84%E8%A7%A3%E5%86%B3%E6%96%B9%E6%B3%95/</link>
-      <pubDate>Tue, 05 Sep 2023 19:40:38 &#43;0000</pubDate>
-      <guid>https://moriform.com/2023/09/05/cubase%E6%B0%B4%E5%B9%B3%E6%BB%9A%E5%8A%A8%E5%8F%8D%E5%90%91%E7%9A%84%E8%A7%A3%E5%86%B3%E6%96%B9%E6%B3%95/</guid>
-      <description>&lt;h3 id=&#34;前言&#34;&gt;前言&lt;/h3&gt;
-&lt;p&gt;Cubase是一款相当常用的数字音频工作站，有着相当广泛的用户群体，其公司Steinberg也在音频行业有着相当大的话语权，制定了VST和VST3的音频插件标准。&lt;/p&gt;
-&lt;p&gt;作为一家制定标准的公司，我们能够理解其软件制作上为了优化自己独特的工作流程指定不同的快捷键，毕竟其他公司出品软件的快捷键也各不相同。但是其在Windows操作系统下的Cubase却有一个惊为天人的快捷键，就是shift+鼠标滚轮用于水平滚动，说其惊为天人是因为它的鼠标滚轮的滚动方式与其他所有主流软件(不限于音频工作站)的水平滚动是相反的。&lt;/p&gt;
-&lt;p&gt;这种非人的操作方式在论坛上2014年就被人提出，通过论坛可以得到以下的信息：&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;这个问题仅存在于Windows操作系统下的Cubase和Nuendo。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;官方知道这个bug，称与操作系统相关。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;一直到现在Cubase 12这个问题还没有被官方修复。&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;所以当下要想解决这个问题只能自己通过鼠标宏绑定软件来解决。本文介绍一种基于软件X-MOUSE的方法来解决大部分的问题。&lt;/p&gt;
-&lt;h3 id=&#34;工具&#34;&gt;工具&lt;/h3&gt;
-&lt;p&gt;X-Mouse Button Control 软件&lt;/p&gt;
-&lt;p&gt;Windows操作软件&lt;/p&gt;
-&lt;p&gt;Cubase 10.0.5（目前个人使用的版本，与当前版本的解决方法通用）&lt;/p&gt;
-&lt;h3 id=&#34;操作步骤&#34;&gt;操作步骤&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;下载对应的软件&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;启动X-Mouse软件，点击add添加新的鼠标预设，在跳出的应用选择窗口中选中cubase 10应用，设置描述作为预设的标题。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;进入Layer2,在Wheel Up的选单中选择Mouse Wheel Down，在Wheel Down的选单中选择Mouse Wheel Up。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;进入左下角的Settings页面，在Modifier Keys中勾选第一项Enable,然后在下面的Activate Layer 2中选择Shift，点击确定退出Settings页面。&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;主界面点击Apply。&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;这样打开Cubase后就可以愉快地用正确的姿势进行水平滚动了。&lt;/p&gt;
-&lt;h3 id=&#34;高级&#34;&gt;高级&lt;/h3&gt;
-&lt;p&gt;上述方法可以解决大部分的问题而非全部。单纯用软件内的插件和界面不大的插件是没有问题的，但如果在Cubase中使用本身会用到正常水平滚动的插件(比如Vocaloid,Synthesizer V和Melodyne)，加上X-Mouse对Cubase的反转Buff就会让本身正常的插件反向水平滚动。&lt;/p&gt;
-&lt;p&gt;所以如果是会在Cubase中使用术力口工具或修音工具的用户还需要进行一步，来指定鼠标宏生效的软件界面。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;打开Cubase软件，显示一个任意的工程界面&lt;/p&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;在不最小化Cubase的情况下打开X-Mouse，从左侧的大窗口中选择设置的预设，点击Edit，进入Find Window，在Find Method中有一个靶心一样的图标，拖动这个图标到Cubase的主工程界面(不要拖动到插件界面上)，点击OK退出界面，点击Apply。&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;这样操作后在Cubase中启动Vocaloid和Melonyne之类也能够正常水平拖动了。&lt;/p&gt;
-&lt;h3 id=&#34;后话&#34;&gt;后话&lt;/h3&gt;
-&lt;p&gt;查文件折腾了这么多，10多年来一直有人提这个问题，但是从官方的回信来看实际上他们也不想深入解决这个问题。作为正版受害者也只能看着官方这态度憋着气自己找方法解决，每次写术前多开一个应用也挺膈应人的。毕竟现在能用的DAW太多了不用惯着这群官方，能用其他的来写就尽量往其他DAW搬了。反正在官方解决这个问题前是不会再给Steinberg多花一分钱了。&lt;/p&gt;
-</description>
     </item>
   </channel>
 </rss>
