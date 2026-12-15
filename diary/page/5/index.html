@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-cn" data-theme="light">
+<html lang="zh-cn" data-theme="light" data-built-at="1797334303" data-private-hours="1">
 <head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark"><title>日记 · 森月台</title>
@@ -22,15 +22,31 @@
       document.documentElement.setAttribute("data-theme", t);
     } catch (e) {}
   })();
-</script><link rel="stylesheet" href="/css/moriform.min.55a1bbfc7fb789505fa9dc23898da5aa0c88570961fb4b567890fb9949dbb8c2.css">
+</script>
+<script>
+  (function () {
+    try {
+      var html = document.documentElement;
+      var hours = Number(html.getAttribute("data-private-hours")) || 48;
+      if (!isFinite(hours) || hours <= 0) hours = 48;
+      var built = Number(html.getAttribute("data-built-at")) * 1000;
+      if (!isFinite(built) || built < 0) built = 0;
+      if (built && Date.now() < built + hours * 3600000) {
+        html.classList.add("hide-private");
+      }
+    } catch (e) {}
+  })();
+</script><link rel="stylesheet" href="/css/moriform.min.e1a1dac1e2a13a86c7a6c0f3c27bdf522186c53f3396ad3a05c5927191f4331b.css">
 <script defer src="https://umami.moriform.com/script.js" data-website-id="645a628f-4101-4e5b-b1a5-f719c6b70cde" data-domains="moriform.com,www.moriform.com"></script>
 </head>
-<body class="is-list"><aside class="rail">
+<body><aside class="rail">
   <a class="rail__brand" href="/"><img class="rail__avatar" src="/img/avatar_hu_74adc551ab814e30.webp" alt="暄穗" width="48" height="48"><span class="rail__names">
       <span class="rail__title">森月台</span>
       <span class="rail__sub">森林深处少有人经过的站点</span>
     </span>
   </a><nav class="rail__nav" aria-label="栏目"><a class="nav-item" href="/"><span class="nav-item__label">博客</span>
+      </a><a class="nav-item is-active" href="/diary/" data-private><span class="nav-item__label">日记</span>
+      </a><a class="nav-item" href="/note/" data-private><span class="nav-item__label">说说</span>
       </a><a class="nav-item" href="/search/"><span class="nav-item__label">搜索</span>
       </a><a class="nav-item" href="/archives/"><span class="nav-item__label">存档</span>
       </a><a class="nav-item" href="/passenger/"><span class="nav-item__label">友链</span>
@@ -40,7 +56,7 @@
   <div class="rail__group">
     <p class="rail__group-title">标签</p>
     <ul class="rail__tags">
-      <li class="rail__tag rail__tag--pinned"><span class="dot dot--pin"></span><a href="/tags/%E9%9F%B3%E9%A2%91/">音频</a></li>
+      <li class="rail__tag"><span class="dot dot--pin"></span><a href="/tags/%E9%9F%B3%E9%A2%91/">音频</a></li>
     </ul>
   </div>
 
@@ -65,7 +81,34 @@
     <h1 class="page-head__title">日记</h1>
   </div>
 </header>
-<div class="diary-list"><h2 class="diary-year">2025</h2><a class="diary-entry" href="/diary/20250622/">
+<div class="diary-list"><h2 class="diary-year">2025</h2><a class="diary-entry" href="/diary/20250629/">
+  <span class="diary-entry__date">
+    <span class="diary-entry__md"><time datetime="2025-06-29">06.29</time></span>
+    <span class="diary-entry__weekday">周日</span>
+  </span>
+  <div class="diary-entry__body">
+    <p class="diary-entry__text">父母不在家里，去看w姐的新房了 中午拿最后一包葱油面吃了，因为感觉面少了就多加了一把，结果面多了……面多了味道就淡了，所以又加了一包葱油…… 晚上下雨，在外面吃串串，就着一瓶大窑和lz哥把追加的菜品吃完了。 本来晚上就想吃烤冷面，就在京东点 …</p>
+  </div>
+</a>
+<a class="diary-entry" href="/diary/20250624/">
+  <span class="diary-entry__date">
+    <span class="diary-entry__md"><time datetime="2025-06-24">06.24</time></span>
+    <span class="diary-entry__weekday">周二</span>
+  </span>
+  <div class="diary-entry__body">
+    <p class="diary-entry__text">the lab versailles 今天也是下了一天的雨，说好再去银行也取消了。 下午在玩vr，玩了the lab和Versailles VR。the lab是valve自己出的类似vr初心者说明书的东西，告诉玩家一个基础的vr游戏长什么 …</p>
+  </div>
+</a>
+<a class="diary-entry" href="/diary/20250623/">
+  <span class="diary-entry__date">
+    <span class="diary-entry__md"><time datetime="2025-06-23">06.23</time></span>
+    <span class="diary-entry__weekday">周一</span>
+  </span>
+  <div class="diary-entry__body">
+    <p class="diary-entry__text">上午和母亲去银行把存款证明的钱给取了，但是下午听说续签的时候还需要存款证明，可能又要再存一笔钱。 中午吃了葱油面料包的葱油面，因为面加多了而且加了丝瓜所以味道很淡。 下午用quest3进行锻炼，确实拳击训练无氧运动消耗了很多的热量，配合着B …</p>
+  </div>
+</a>
+<a class="diary-entry" href="/diary/20250622/">
   <span class="diary-entry__date">
     <span class="diary-entry__md"><time datetime="2025-06-22">06.22</time></span>
     <span class="diary-entry__weekday">周日</span>
@@ -398,33 +441,6 @@
     <p class="diary-entry__text">去达州烧香了，早去晚归。中午在伯父家里面吃饭，下午回奶奶家烧香，去看了父亲曾经学习生活的县城。 (在树林中拍摄了阳光洒下来时的影子) 回成都的火车上在看一本叫做《蛤蟆先生看心理医生》的书，拿柳林风声的角色来写的心理学相关的故事。主要讲了一些 …</p>
   </div>
 </a>
-<a class="diary-entry" href="/diary/20250112/">
-  <span class="diary-entry__date">
-    <span class="diary-entry__md"><time datetime="2025-01-12">01.12</time></span>
-    <span class="diary-entry__weekday">周日</span>
-  </span>
-  <div class="diary-entry__body">
-    <p class="diary-entry__text">看完纯情房东俏房客 然后看了几本宇宙兄弟</p>
-  </div>
-</a>
-<a class="diary-entry" href="/diary/20250111/">
-  <span class="diary-entry__date">
-    <span class="diary-entry__md"><time datetime="2025-01-11">01.11</time></span>
-    <span class="diary-entry__weekday">周六</span>
-  </span>
-  <div class="diary-entry__body">
-    <p class="diary-entry__text">看完怪物王女之后 给love hina开了个头</p>
-  </div>
-</a>
-<a class="diary-entry" href="/diary/20250110/">
-  <span class="diary-entry__date">
-    <span class="diary-entry__md"><time datetime="2025-01-10">01.10</time></span>
-    <span class="diary-entry__weekday">周五</span>
-  </span>
-  <div class="diary-entry__body">
-    <p class="diary-entry__text">看完昭和元禄落语心中后看了怪物王女</p>
-  </div>
-</a>
 </div>
 <nav class="pager" aria-label="分页">
   <a href="/diary/page/4/" rel="prev">←</a>
@@ -463,5 +479,5 @@
   </script>
 </footer>
 </div>
-  </main><script src="/js/moriform.min.e62d8b85a9b0a5c0ef78b322615dc5168ad33d4b831606a03595988e15d592dd.js" defer></script></body>
+  </main><script src="/js/moriform.min.fb9eb66a6f11ec994575ef4169cf734dfb445ed6c8c3b4202f5611d3b3aa439a.js" defer></script></body>
 </html>
