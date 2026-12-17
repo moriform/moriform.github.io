@@ -1,27 +1,43 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://moriform.com/</loc>
-    <lastmod>2026-12-14T11:16:17+08:00</lastmod>
+    <loc>https://moriform.com/tags/anki/</loc>
+    <lastmod>2026-12-17T14:37:09+08:00</lastmod>
+  </url>
+  <url>
+    <loc>https://moriform.com/categories/</loc>
+    <lastmod>2026-12-17T14:37:09+08:00</lastmod>
   </url>
   <url>
     <loc>https://moriform.com/post/</loc>
-    <lastmod>2026-12-12T20:38:16+08:00</lastmod>
+    <lastmod>2026-12-17T14:37:09+08:00</lastmod>
+  </url>
+  <url>
+    <loc>https://moriform.com/tags/</loc>
+    <lastmod>2026-12-17T14:37:09+08:00</lastmod>
+  </url>
+  <url>
+    <loc>https://moriform.com/2026/12/17/amateurradiotest/</loc>
+    <lastmod>2026-12-17T14:37:09+08:00</lastmod>
+  </url>
+  <url>
+    <loc>https://moriform.com/tags/%E6%97%A0%E7%BA%BF%E7%94%B5/</loc>
+    <lastmod>2026-12-17T14:37:09+08:00</lastmod>
+  </url>
+  <url>
+    <loc>https://moriform.com/</loc>
+    <lastmod>2026-12-17T14:37:09+08:00</lastmod>
+  </url>
+  <url>
+    <loc>https://moriform.com/categories/%E7%9F%A5%E8%AF%86/</loc>
+    <lastmod>2026-12-17T14:37:09+08:00</lastmod>
   </url>
   <url>
     <loc>https://moriform.com/2026/12/12/ybhbsrfa/</loc>
     <lastmod>2026-12-12T20:38:16+08:00</lastmod>
   </url>
   <url>
-    <loc>https://moriform.com/categories/</loc>
-    <lastmod>2026-11-26T16:18:26+08:00</lastmod>
-  </url>
-  <url>
     <loc>https://moriform.com/tags/hugo/</loc>
-    <lastmod>2026-11-26T16:18:26+08:00</lastmod>
-  </url>
-  <url>
-    <loc>https://moriform.com/tags/</loc>
     <lastmod>2026-11-26T16:18:26+08:00</lastmod>
   </url>
   <url>
@@ -58,10 +74,6 @@
   </url>
   <url>
     <loc>https://moriform.com/2026/09/04/rvchatvdstandable/</loc>
-    <lastmod>2026-09-04T17:23:42+08:00</lastmod>
-  </url>
-  <url>
-    <loc>https://moriform.com/categories/%E7%9F%A5%E8%AF%86/</loc>
     <lastmod>2026-09-04T17:23:42+08:00</lastmod>
   </url>
   <url>

@@ -5,8 +5,22 @@
     <link>https://moriform.com/tags/</link>
     <description>森林深处少有人经过的站点。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 15 Dec 2026 12:57:04 &#43;0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 07:50:17 &#43;0000</lastBuildDate>
     <atom:link href="https://moriform.com/tags/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Anki</title>
+      <link>https://moriform.com/tags/anki/</link>
+      <pubDate>Thu, 17 Dec 2026 14:37:09 &#43;0800</pubDate>
+      <guid>https://moriform.com/tags/anki/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>无线电</title>
+      <link>https://moriform.com/tags/%E6%97%A0%E7%BA%BF%E7%94%B5/</link>
+      <pubDate>Thu, 17 Dec 2026 14:37:09 &#43;0800</pubDate>
+      <guid>https://moriform.com/tags/%E6%97%A0%E7%BA%BF%E7%94%B5/</guid>
+      <description></description>
+    </item>
     <item>
       <title>Hugo</title>
       <link>https://moriform.com/tags/hugo/</link>
@@ -131,20 +145,6 @@
       <link>https://moriform.com/tags/%E5%93%8D%E5%BA%A6%E8%A1%A5%E5%81%BF/</link>
       <pubDate>Sun, 22 Feb 2026 21:38:26 &#43;0000</pubDate>
       <guid>https://moriform.com/tags/%E5%93%8D%E5%BA%A6%E8%A1%A5%E5%81%BF/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>音频</title>
-      <link>https://moriform.com/tags/%E9%9F%B3%E9%A2%91/</link>
-      <pubDate>Sun, 22 Feb 2026 21:38:26 &#43;0000</pubDate>
-      <guid>https://moriform.com/tags/%E9%9F%B3%E9%A2%91/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>音频插件</title>
-      <link>https://moriform.com/tags/%E9%9F%B3%E9%A2%91%E6%8F%92%E4%BB%B6/</link>
-      <pubDate>Sun, 22 Feb 2026 21:38:26 &#43;0000</pubDate>
-      <guid>https://moriform.com/tags/%E9%9F%B3%E9%A2%91%E6%8F%92%E4%BB%B6/</guid>
       <description></description>
     </item>
   </channel>

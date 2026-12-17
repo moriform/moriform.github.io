@@ -5,8 +5,32 @@
     <link>https://moriform.com/categories/%E7%9F%A5%E8%AF%86/</link>
     <description>森林深处少有人经过的站点。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 15 Dec 2026 12:57:04 &#43;0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 07:50:17 &#43;0000</lastBuildDate>
     <atom:link href="https://moriform.com/categories/%E7%9F%A5%E8%AF%86/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>业余无线电考试Anki题库分享</title>
+      <link>https://moriform.com/2026/12/17/amateurradiotest/</link>
+      <pubDate>Thu, 17 Dec 2026 14:37:09 &#43;0800</pubDate>
+      <guid>https://moriform.com/2026/12/17/amateurradiotest/</guid>
+      <description>&lt;h2 id=&#34;这是什么&#34;&gt;这是什么&lt;/h2&gt;
+&lt;p&gt;暄穗在考业余无线电B证的时候使用DeepSeek通过一份业余无线电台操作技术能力验证题库B类（2025年版）制作了一份Anki题库，花一天半的时间背完之后通过了考试。Anki记忆对于这种纯题库的考试还是相当有用的，所以我决定用相同的方法把业余无线电台操作技术能力验证各个等级的题库都制作成Anki版本供无线电爱好者使用。&lt;/p&gt;
+&lt;h2 id=&#34;题库说明&#34;&gt;题库说明&lt;/h2&gt;
+&lt;p&gt;题库全为选择题，包括单选题和多选题，按照学习的章节分类。&lt;/p&gt;
+&lt;p&gt;题目卡片使用了答案乱序的方式，即同一题第一次测试的时候答案是B，之后的测试正确答案就不一定是B，以避免看题目背诵答案选项。答案乱序使用了JavaScript脚本实现，使用者不需要了解这个语言，直接使用即可。&lt;/p&gt;
+&lt;p&gt;题库来源为&lt;a href=&#34;https://www.crac.org.cn/?p=1287&#34;&gt;业余无线电台操作技术能力验证题库（2025年版）&lt;/a&gt;提供的业余无线电台操作技术能力验证题库A类（2025年版），业余无线电台操作技术能力验证题库B类（2025年版）和业余无线电台操作技术能力验证题库C类（2025年版）。&lt;/p&gt;
+&lt;p&gt;题库的图来源于&lt;a href=&#34;https://github.com/bd8bzy/crac-exam-b&#34;&gt;bd8bzy/crac-exam-b: Chinese Amateur Radio Operation License exam lib for class B&lt;/a&gt;（该题库里面部分题目有简短的题解可以参考）。&lt;/p&gt;
+&lt;h2 id=&#34;使用方法&#34;&gt;使用方法&lt;/h2&gt;
+&lt;p&gt;安装Anki之后直接用Anki打开题库即可进行记忆。对于Anki不会使用的入门人士参考&lt;a href=&#34;https://search.bilibili.com/all?from_source=web_search&amp;amp;keyword=anki&amp;amp;pubtime_begin_s=1245945600&amp;amp;pubtime_end_s=1797523199&#34;&gt;anki-哔哩哔哩_bilibili&lt;/a&gt;选一个10分钟的视频速成即可，题库本身自带模板和样式。&lt;/p&gt;
+&lt;p&gt;暄穗推荐一天背诵一个章节的内容，这样花一周的时间学习巩固知识点更有效也更游刃有余。&lt;/p&gt;
+&lt;p&gt;题库只负责展示记忆知识点，没有详解。所以记忆的时候，对于不理解的知识点，务必进行拓展搜索，通过百科，AI，他人讲解或&lt;a href=&#34;https://book.douban.com/subject/37204042/&#34;&gt;业余无线电通信 第六版 (豆瓣)&lt;/a&gt;知其所以然。&lt;/p&gt;
+&lt;h2 id=&#34;下载&#34;&gt;下载&lt;/h2&gt;
+&lt;p&gt;&lt;a href=&#34;https://moriform.com/downloads/amateurRadioAtiku.apkg&#34;&gt;A类题库&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://moriform.com/downloads/amateurRadioBtiku.apkg&#34;&gt;B类题库&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://moriform.com/downloads/amateurRadioCtiku.apkg&#34;&gt;C类题库&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id=&#34;73&#34;&gt;73&lt;/h2&gt;
+&lt;p&gt;73&lt;/p&gt;
+</description>
+    </item>
     <item>
       <title>VRChat模拟全身追踪的方案</title>
       <link>https://moriform.com/2026/09/04/rvchatvdstandable/</link>
@@ -1115,61 +1139,6 @@ HOTLINK_INCLUDE_PATHS: /weibo
 &lt;p&gt;&lt;img src=&#34;https://moriform.com/2022/10/25/reaper%E4%B8%AD%E5%88%86%E9%A2%91%E5%A4%84%E7%90%86%E6%96%B9%E6%A1%88/Snipaste_2022-10-25_18-13-20.webp&#34; alt=&#34;&#34; width=&#34;719&#34; height=&#34;276&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/p&gt;
 &lt;p&gt;最后通过Joiner的结合完成单轨的分频音频处理。可以通过Joiner上各轨的输入量来明显听清各频段处理的效果。&lt;/p&gt;
 &lt;p&gt;#reaper #js插件 #音频&lt;/p&gt;
-</description>
-    </item>
-    <item>
-      <title>RSS的实践</title>
-      <link>https://moriform.com/2022/10/24/rss%E7%9A%84%E4%B8%80%E4%BA%9B%E5%AE%9E%E8%B7%B5/</link>
-      <pubDate>Mon, 24 Oct 2022 19:40:38 &#43;0000</pubDate>
-      <guid>https://moriform.com/2022/10/24/rss%E7%9A%84%E4%B8%80%E4%BA%9B%E5%AE%9E%E8%B7%B5/</guid>
-      <description>&lt;h2 id=&#34;可以跳过的碎碎念&#34;&gt;可以跳过的碎碎念&lt;/h2&gt;
-&lt;blockquote&gt;
-&lt;p&gt;你的Bilibili首页，应该是https://search.bilibili.com&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;我是比较晚接触互联网的那一批。08年联网11年微博12年B站。在社交平台的一些交流中能够明显感觉到表面互联网（说白了就是大平台，没有限制人人都知道的都能无条件使用的平台）越来越不是真人能呆的地方。&lt;/p&gt;
-&lt;p&gt;昨天决定重新看看中V（中文术力口而不是中文皮套人），除了发出看板娘更加圆润的感慨，还顺便看了看B站更新了几年的非官方周刊。发现现在的30名里面基本都是营销号和解说，也愈发明白了B站绝不可能倒闭这一事实。&lt;/p&gt;
-&lt;p&gt;记得2015年左右游戏区发生这么一回事，区榜首是一个介绍扫雷游戏规则的视频，语速偏快，只有不到一分钟。评论区很多都在说这样会带坏游戏区做视频的风气。时间转回现在，看这种视频打发时间的人更多了，这样的视频的流量更多了，于是这样的视频就多了。我没有资格说别人做视频的，只能尽量避免看到这种视频。&lt;/p&gt;
-&lt;p&gt;细数一下有多少时间花在了本来应该查找资料结果去看其他的娱乐去了？放在没有这些介质的年代我们的社交网络消遣其实和上一辈晚饭后去逛公园性质是一样的，不一样的是他们逛完公园就回家了，而我们一直在公园呆着，就和无家去的流浪汉一样。&lt;/p&gt;
-&lt;p&gt;所以我的B站首页从一开始的bilibili.tv变成t.bilibili.com,在使用RSS之后成为了search.bilibili.com。除了我真正输入的查询，其他的都不是当下所需要的。&lt;/p&gt;
-&lt;p&gt;微博很早之前就昏天黑地，各种假消息频出。看他们有各种消息传播链，看着是人不是人都在里面搅混水，这样凌晨情绪到了最低谷，思考这样的平台的意义。距离我千里之外的人在我还没有完成当下最重要的事的时候对我而言没有任何意义却占据了我整个手机屏幕，而就是这些东西成为了流量吸取了大量了经济，实现了货币的贬值。&lt;/p&gt;
-&lt;p&gt;于是就在这种情况下我选择了RSS订阅资讯。我关心的除了宇宙爆炸和学术震荡这样的大事，其他的就只有我的自身和我的周边了。&lt;/p&gt;
-&lt;p&gt;关于我对于当下信息的质量多么失望的事我能不重复写个一天一夜，上面很显然是我满是情感的偏题，现在说一下我的RSS系统。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;以下的阅读需要你能够有酷比的上网姿势&lt;/strong&gt;&lt;/p&gt;
-&lt;h2 id=&#34;rss系统&#34;&gt;RSS系统&lt;/h2&gt;
-&lt;p&gt;我的RSS系统分成三个硬件。Iphone作为资讯订阅了一些微博用户作为时事和游戏折扣的消息订阅，订阅了一些推特上的单图漫画家和推特“Aviutlスクリプト”关键词。使用的是Reeder 5，这个阅读器最大的特点是自己定义收藏tag可以把社会消息和情头分开。&lt;/p&gt;
-&lt;p&gt;Ipad因为不能升级IOS15所以用的是netnewswire,也是个不错的IOS端RSS阅读器，用来订阅一些技术博客等长文。&lt;/p&gt;
-&lt;p&gt;PC端的是Fluent Reader，用来替代bilibili和Youtube的关注，简单说就是用来听术力口和术人口的。RSS阅读器的这种列表视图其实用来看视频时相当方便的，按左右键就能直接切视频画面。
-&lt;img
-  src=&#34;https://moriform.com/2022/10/24/rss%E7%9A%84%E4%B8%80%E4%BA%9B%E5%AE%9E%E8%B7%B5/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%28148%29_hu_2b0d528772458da.webp&#34;
-  srcset=&#34;https://moriform.com/2022/10/24/rss%E7%9A%84%E4%B8%80%E4%BA%9B%E5%AE%9E%E8%B7%B5/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%28148%29_hu_22730b660188add1.webp 800w, https://moriform.com/2022/10/24/rss%E7%9A%84%E4%B8%80%E4%BA%9B%E5%AE%9E%E8%B7%B5/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%28148%29_hu_2b0d528772458da.webp 1600w&#34;
-  sizes=&#34;(max-width: 700px) 100vw, 780px&#34;
-  width=&#34;1600&#34; height=&#34;900&#34;
-  alt=&#34;&#34;
-  loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
-用RSS订阅视频需要对于网站本身有一定的了解，比如NICONICO的视频我暂时没有订阅的方法所以我用对应的关键词来搜索B站的搬运视频。Youtube的内嵌视频可以调倍速和高清晰度，B站的内嵌视频不能调倍速，也不能有高清视频。&lt;/p&gt;
-&lt;p&gt;所以总结一下，一个RSS系统需要一个RSS阅读器以及RSS订阅源。阅读器有很多大家可以自己去尝试。RSS源首先去看官方是否有自己的RSS订阅源，一般会有一个长这样的标识：&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://moriform.com/2022/10/24/rss%E7%9A%84%E4%B8%80%E4%BA%9B%E5%AE%9E%E8%B7%B5/Snipaste_2022-10-23_22-09-51.webp&#34; alt=&#34;&#34; width=&#34;82&#34; height=&#34;96&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&lt;/p&gt;
-&lt;p&gt;如果没有看到试着在博客主页网址后面加上feed或atom来看看有没有像代码一样的东西出来，如果有，那么这个网址就是订阅源了。&lt;/p&gt;
-&lt;p&gt;顺便一提，森月台的订阅源是&lt;a href=&#34;https://moriform.com/feed/&#34;&gt;森月台&lt;/a&gt;或者&lt;a href=&#34;https://moriform.com/feed/atom&#34;&gt;森月台&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;如果一个常见的网站没有官方的订阅源(像B站),那么需要一些第三方的RSS订阅源来支持订阅，比较常见的开箱即用的是RSShub&lt;/p&gt;
-&lt;h3 id=&#34;rsshub&#34;&gt;RSShub&lt;/h3&gt;
-&lt;p&gt;&lt;a href=&#34;https://docs.rsshub.app/&#34;&gt;RSSHub&lt;/a&gt;是DIYGOD佬发起的一项RSS订阅源补全计划，许多本不存在的RSS源和改良的RSS源都可以在这里找到。细读里面感兴趣的平台的条目就可以试着做出自己想要的RSS源了。&lt;/p&gt;
-&lt;h3 id=&#34;rsshub-radar&#34;&gt;RSSHub Radar&lt;/h3&gt;
-&lt;p&gt;&lt;a href=&#34;https://github.com/DIYgod/RSSHub-Radar&#34;&gt;RSSHub-Radar&lt;/a&gt;是RSShub的浏览器配套工具，在Chrome里面打开一个网页后这个插件会自动查找当前网页的相关RSS订阅源直接复制就能用，降低了查找RSS源的难度。&lt;/p&gt;
-&lt;h2 id=&#34;实践&#34;&gt;实践&lt;/h2&gt;
-&lt;p&gt;RSS系统的订阅方式很简单，将订阅源直接放入RSS阅读器就行。现在我们来简单进行一些操作。&lt;/p&gt;
-&lt;h3 id=&#34;epicbundle&#34;&gt;Epicbundle&lt;/h3&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.epicbundle.com/&#34;&gt;Epic Bundle&lt;/a&gt;是一个慈善包的整合网站，里面有humblebundle，fanatical和indiegala等包包的更新，以前会经常去这几个看新的包包，尤其是fanatical的游戏包发布了跟没发布一样不仔细看都不知道更新了什么游戏包，所以我们直接订阅EpicbundleRSS源。我们直接查看它的首页，有一个RSS Feed，点进去就是一个订阅源，塞入阅读器就可以了。&lt;/p&gt;
-&lt;h3 id=&#34;weibo&#34;&gt;Weibo&lt;/h3&gt;
-&lt;p&gt;微博上我订阅每日荐游君作为游戏折扣的消息，搜索每日荐游君的主页点进去，此时Radar就已经亮了可以直接复制订阅源。https://rsshub.app/weibo/user/6137455005，可以看见RSS源的网址方式是/平台/项目/UID。按照这个规律一些时候Radar没有反应我们也可以按照此规律做出RSS源。&lt;/p&gt;
-&lt;h3 id=&#34;youtube&#34;&gt;Youtube&lt;/h3&gt;
-&lt;p&gt;Youtube上的博主主页点进去你可以看见Radar有消息，可以得到Youtube的官方RSS源，但是之前展示的图片可以看见我们要的是内嵌视频的订阅，这个官方订阅没有内嵌视频只是引诱我们进去点广告的。我们要用自定义的RSS源。
-查阅资料后我们看见，Youtube的博主订阅的格式是https://rsshub.app/youtube/channel/UID。按照这样的方式我们制作订阅源。
-比如雪乃イト的网址是https://www.youtube.com/channel/UCeNMaEGAcBG3xrIrtnQXo7g，后面的UC那一串就是该用户的UID，所以订阅源是https://rsshub.app/youtube/channel/UCeNMaEGAcBG3xrIrtnQXo7g。
-再比如REAPER Mania是https://www.youtube.com/c/REAPERMania, /c/后面不是UID而是频道的名字，这个时候我们复制官方的RSS源https://www.youtube.com/feeds/videos.xml?channel_id=UCq297H7Ca98HlB5mVFHGSsQ，后面那一串就是UID，配合原来的模板直接贴上去就能使用。&lt;/p&gt;
-&lt;h3 id=&#34;bilibili&#34;&gt;Bilibili&lt;/h3&gt;
-&lt;p&gt;一般UP主的订阅方式按照Radar订阅就行了，现在我们要订阅NICO的週刊VOCAL Character &amp;amp; UTAU RANKING，因为没有找到NICO的订阅方式，而且这个节目每一期都有bilibili搬运，所以我们直接用关键词搜索。查阅BILIBILI词条发现确实有这个功能，生成RSS源https://rsshub.app/bilibili/vsearch/周刊VOCAL_Character・UTAU Ranking/pubdate。这个时候发现里面有一个【伪】周刊的标题，看了一下不是我们需要的视频，所以我们使用滤镜把标题的伪给去掉。方法一是Fluent Reader里面有系统自带的过滤功能，方法二是RSS源的文档里面提到了过滤的功能设置使用RSS源https://rsshub.app/bilibili/vsearch/周刊VOCAL_Character・UTAU Ranking/pubdate?filterout_title=伪&lt;/p&gt;
-&lt;p&gt;#rss&lt;/p&gt;
 </description>
     </item>
   </channel>

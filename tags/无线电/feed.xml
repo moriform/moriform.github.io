@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>无线电 · 森月台</title>
+    <link>https://moriform.com/tags/%E6%97%A0%E7%BA%BF%E7%94%B5/</link>
+    <description>森林深处少有人经过的站点。</description>
+    <language>zh-cn</language>
+    <lastBuildDate>Thu, 17 Dec 2026 07:50:17 &#43;0000</lastBuildDate>
+    <atom:link href="https://moriform.com/tags/%E6%97%A0%E7%BA%BF%E7%94%B5/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>业余无线电考试Anki题库分享</title>
+      <link>https://moriform.com/2026/12/17/amateurradiotest/</link>
+      <pubDate>Thu, 17 Dec 2026 14:37:09 &#43;0800</pubDate>
+      <guid>https://moriform.com/2026/12/17/amateurradiotest/</guid>
+      <description>&lt;h2 id=&#34;这是什么&#34;&gt;这是什么&lt;/h2&gt;
+&lt;p&gt;暄穗在考业余无线电B证的时候使用DeepSeek通过一份业余无线电台操作技术能力验证题库B类（2025年版）制作了一份Anki题库，花一天半的时间背完之后通过了考试。Anki记忆对于这种纯题库的考试还是相当有用的，所以我决定用相同的方法把业余无线电台操作技术能力验证各个等级的题库都制作成Anki版本供无线电爱好者使用。&lt;/p&gt;
+&lt;h2 id=&#34;题库说明&#34;&gt;题库说明&lt;/h2&gt;
+&lt;p&gt;题库全为选择题，包括单选题和多选题，按照学习的章节分类。&lt;/p&gt;
+&lt;p&gt;题目卡片使用了答案乱序的方式，即同一题第一次测试的时候答案是B，之后的测试正确答案就不一定是B，以避免看题目背诵答案选项。答案乱序使用了JavaScript脚本实现，使用者不需要了解这个语言，直接使用即可。&lt;/p&gt;
+&lt;p&gt;题库来源为&lt;a href=&#34;https://www.crac.org.cn/?p=1287&#34;&gt;业余无线电台操作技术能力验证题库（2025年版）&lt;/a&gt;提供的业余无线电台操作技术能力验证题库A类（2025年版），业余无线电台操作技术能力验证题库B类（2025年版）和业余无线电台操作技术能力验证题库C类（2025年版）。&lt;/p&gt;
+&lt;p&gt;题库的图来源于&lt;a href=&#34;https://github.com/bd8bzy/crac-exam-b&#34;&gt;bd8bzy/crac-exam-b: Chinese Amateur Radio Operation License exam lib for class B&lt;/a&gt;（该题库里面部分题目有简短的题解可以参考）。&lt;/p&gt;
+&lt;h2 id=&#34;使用方法&#34;&gt;使用方法&lt;/h2&gt;
+&lt;p&gt;安装Anki之后直接用Anki打开题库即可进行记忆。对于Anki不会使用的入门人士参考&lt;a href=&#34;https://search.bilibili.com/all?from_source=web_search&amp;amp;keyword=anki&amp;amp;pubtime_begin_s=1245945600&amp;amp;pubtime_end_s=1797523199&#34;&gt;anki-哔哩哔哩_bilibili&lt;/a&gt;选一个10分钟的视频速成即可，题库本身自带模板和样式。&lt;/p&gt;
+&lt;p&gt;暄穗推荐一天背诵一个章节的内容，这样花一周的时间学习巩固知识点更有效也更游刃有余。&lt;/p&gt;
+&lt;p&gt;题库只负责展示记忆知识点，没有详解。所以记忆的时候，对于不理解的知识点，务必进行拓展搜索，通过百科，AI，他人讲解或&lt;a href=&#34;https://book.douban.com/subject/37204042/&#34;&gt;业余无线电通信 第六版 (豆瓣)&lt;/a&gt;知其所以然。&lt;/p&gt;
+&lt;h2 id=&#34;下载&#34;&gt;下载&lt;/h2&gt;
+&lt;p&gt;&lt;a href=&#34;https://moriform.com/downloads/amateurRadioAtiku.apkg&#34;&gt;A类题库&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://moriform.com/downloads/amateurRadioBtiku.apkg&#34;&gt;B类题库&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://moriform.com/downloads/amateurRadioCtiku.apkg&#34;&gt;C类题库&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id=&#34;73&#34;&gt;73&lt;/h2&gt;
+&lt;p&gt;73&lt;/p&gt;
+</description>
+    </item>
+  </channel>
+</rss>
